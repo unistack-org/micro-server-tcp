@@ -4,7 +4,7 @@ go 1.26.0
 
 require (
 	go.unistack.org/micro/v5 v5.0.4
-	golang.org/x/net v0.63.0
+	golang.org/x/net v0.64.0
 )
 
 require (
